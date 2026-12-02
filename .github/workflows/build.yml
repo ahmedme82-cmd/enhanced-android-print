@@ -23,8 +23,13 @@ jobs:
       - name: Unit tests
         run: gradle :library:testDebugUnitTest --stacktrace
 
-      - name: Build sample debug APK
-        run: gradle :sample:assembleDebug --stacktrace
+      - name: Build app and sample debug APKs
+        run: gradle :app:assembleDebug :sample:assembleDebug --stacktrace
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: enhanced-print-app-debug-apk
+          path: app/build/outputs/apk/debug/*.apk
 
       - uses: actions/upload-artifact@v4
         with:
