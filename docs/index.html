@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Enhanced Android Print</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header>
+  <h1>Enhanced Android Print</h1>
+  <p>Booklet printing and better print options for Android apps.</p>
+</header>
+<main>
+  <section>
+    <h2>Features</h2>
+    <ul>
+      <li>Saddle-stitch booklet imposition, with signature sizes</li>
+      <li>2-up and 4-up layouts</li>
+      <li>Odd or even pages only</li>
+      <li>Force colour or mono</li>
+      <li>Scale, margins, paper size</li>
+      <li>Material 3 options sheet written in Compose</li>
+    </ul>
+  </section>
+  <section>
+    <h2>Quick start</h2>
+    <pre><code>implementation(project(":library"))
+
+EnhancedPrintHelper.showOptionsAndPrint(activity, pdfUri, "My document")</code></pre>
+  </section>
+  <section>
+    <h2>Booklet order (8 pages)</h2>
+    <table>
+      <tr><th>Side</th><th>Left</th><th>Right</th></tr>
+      <tr><td>1 front</td><td>8</td><td>1</td></tr>
+      <tr><td>2 back</td><td>2</td><td>7</td></tr>
+      <tr><td>3 front</td><td>6</td><td>3</td></tr>
+      <tr><td>4 back</td><td>4</td><td>5</td></tr>
+    </table>
+    <p>Print double-sided, fold the stack in the middle.</p>
+  </section>
+  <section>
+    <h2>API</h2>
+    <p><code>PrintOptions</code>, <code>BookletImposer</code>, <code>EnhancedPrintDocumentAdapter</code>,
+    <code>PrintOptionsSheet</code>, <code>EnhancedPrintHelper</code>. See the README for details.</p>
+  </section>
+</main>
+<footer>MIT licensed.</footer>
+</body>
+</html>

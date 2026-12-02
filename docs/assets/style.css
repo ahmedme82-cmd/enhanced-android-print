@@ -1,0 +1,8 @@
+body{font-family:system-ui,sans-serif;margin:0;color:#1b1b1f;background:#fafafa;line-height:1.6}
+header{background:#3f51b5;color:#fff;padding:48px 24px;text-align:center}
+header h1{margin:0 0 8px}
+main{max-width:760px;margin:0 auto;padding:24px}
+pre{background:#272822;color:#f8f8f2;padding:16px;border-radius:8px;overflow-x:auto}
+table{border-collapse:collapse}
+td,th{border:1px solid #ccc;padding:6px 14px}
+footer{text-align:center;padding:24px;color:#666}
