@@ -6,4 +6,4 @@ dependencyResolutionManagement {
     repositories { google(); mavenCentral() }
 }
 rootProject.name = "enhanced-android-print"
-include(":library", ":sample")
+include(":library", ":sample", ":app")
